@@ -44,7 +44,7 @@ where job_title_short = 'Data Analyst'
 order by salary_year_avg DESC
 limit 10;
 ```
-![Top Paying Jobs](project_sql\assets\01_top_paying_jobs.png)
+![Top Paying Jobs](project_sql/assets/01_top_paying_jobs.png)
 
 ### 2.Skills for Top Paying Jobs
 To understand what skills are required for the top-paying jobs, I joined the job postings with the skills data, providing insights into what employers value for high-compensation roles.
@@ -69,7 +69,7 @@ from skills_req
     inner JOIN skills_dim s on sd.skill_id = s.skill_id
 ORDER BY skills_req.salary_year_avg desc
 ```
-![SKills Required for Top Paying Jobs](project_sql\assets\02_skills_for_top_jobs.png)
+![SKills Required for Top Paying Jobs](project_sql/assets/02_skills_for_top_jobs.png)
 
 ### 3. In-Demand Skills for Data Analysts
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand.
@@ -88,7 +88,7 @@ Here's the breakdown of the most demanded skills for data analysts
 
 SQL and Excel remain fundamental, emphasizing the need for strong foundational skills in data processing and spreadsheet manipulation.
 Programming and Visualization Tools like Python, Tableau, and Power BI are essential, pointing towards the increasing importance of technical skills in data storytelling and decision support.
-![List Of the Most In Demand Skills](project_sql\assets\03_Top_demanded_skills_table.png)
+![List Of the Most In Demand Skills](project_sql/assets/03_Top_demanded_skills_table.png)
 
 ### 4.Skills Based on Salary
 Exploring the average salaries associated with different skills revealed which skills are the highest paying.
@@ -104,7 +104,7 @@ group by skills
 order by Average_Salary desc
 limit 25;
 ```
-![Top Paying Skills](project_sql\assets\04_top_paying_skills_table.png)
+![Top Paying Skills](project_sql/assets/04_top_paying_skills_table.png)
 Table of the average salary for the top 10 paying skills for data analysts
 
 ### 5.Most Optimal Skills to Learn
@@ -144,7 +144,7 @@ ORDER BY avg_salary DESC,
     demand_count DESC
 LIMIT 25;
 ```
-![Optimal Skills](project_sql\assets\05_Optimal_Skills.png)
+![Optimal Skills](project_sql/assets/05_Optimal_Skills.png)
 Here's a breakdown of the most optimal skills for Data Analysts in 2023:
 
 
